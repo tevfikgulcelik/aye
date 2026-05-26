@@ -1,0 +1,6 @@
+{
+  "name": "Antalya Yangın Eğitimi",
+  "description": "Antalya Yangın Eğitimi - 6331 sayılı İSG Kanunu kapsamında İş Sağlığı ve Güvenliği sertifikalı Temel Yangın Eğitimi, Acil Durum Söndürme Eğitimi ve tatbikatları.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

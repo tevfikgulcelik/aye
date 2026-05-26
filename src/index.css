@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui: -apple-system, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  --color-fire: #dc2626;
+  --color-fire-dark: #b91c1c;
+  --color-brand-deep: #1e293b;
+}
+
+/* Custom smooth-scroll for a high-end SPA feel */
+html {
+  scroll-behavior: smooth;
+  background-color: #020617;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ef4444;
+}
